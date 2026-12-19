@@ -7,4 +7,4 @@ url = "https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichunge
 entrySelector = ".mitteilungen"
 titleSelector = "a[title]"
 linkSelector = "a[title]"
-contentSelector = [".liste_bild", ".liste_text"]
+contentSelector = [".liste_bild", ".liste_text", ".liste_titel"]
