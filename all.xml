@@ -2,8 +2,26 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://frostrubin.github.io/feeds/all.xml</id>
     <title>Combined feed</title>
-    <updated>2026-12-22T22:37:29.369Z</updated>
+    <updated>2026-12-23T22:25:14.218Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
+    <entry>
+        <title type="html"><![CDATA[Mängelmelder: Bearbeitung der Meldungen nach der Weihnachtspause (Alzenau Mitteilungen)]]></title>
+        <id>https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/M%C3%A4ngelmelder-Bearbeitung-der-Meldungen-nach-der-Weihnachtspause.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7987.1&amp;NavID=2413.44&amp;startkat=1.218</id>
+        <link href="https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/M%C3%A4ngelmelder-Bearbeitung-der-Meldungen-nach-der-Weihnachtspause.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7987.1&amp;NavID=2413.44&amp;startkat=1.218"/>
+        <updated>2026-12-23T22:25:13.825Z</updated>
+        <content type="html"><![CDATA[ Mängel können weiterhin online gemeldet werden
+								
+					weiterlesen » Mängelmelder: Bearbeitung der Meldungen nach der Weihnachtspause]]></content>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alzenauer Wochenmarkt: Änderungen im Dezember (Alzenau Mitteilungen)]]></title>
+        <id>https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/Alzenauer-Wochenmarkt-%C3%84nderungen-im-November-und-Dezember.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7929.1&amp;NavID=2413.44&amp;startkat=1.218</id>
+        <link href="https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/Alzenauer-Wochenmarkt-%C3%84nderungen-im-November-und-Dezember.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7929.1&amp;NavID=2413.44&amp;startkat=1.218"/>
+        <updated>2026-12-21T20:38:14.765Z</updated>
+        <content type="html"><![CDATA[ An Heiligabend, Donnerstag, 24. Dezember 2026, findet der Wochenmarkt statt und ist bis 13 Uhr geöffnet. Die Stadt Alzenau bittet alle Marktbesucherinnen und Marktbesucher, die Änderungen zu beachten.
+								
+					weiterlesen » Alzenauer Wochenmarkt: Änderungen im Dezember]]></content>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Schließzeiten des Rathauses und weiterer städtischer Einrichtungen zum Jahreswechsel 2026/2027 (Alzenau Mitteilungen)]]></title>
         <id>https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/Schlie%C3%9Fzeiten-des-Rathauses-und-weiterer-st%C3%A4dtischer-Einrichtungen-zum-Jahreswechsel-2026-2027.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7944.1&amp;NavID=2413.44&amp;startkat=1.218</id>
@@ -155,14 +173,5 @@
         <content type="html"><![CDATA[ Wenn das Auto plötzlich nicht mehr startet oder Kabel beschädigt sind, im Dachstuhl oder in der Garage ein strenger, „raubtierartiger“ Geruch herrscht, Dämmmaterial verstreut ist und sich Kot sowie Überreste von Beutetieren finden, kann dies von einem Marder verursacht sein. Marder sind ausgezeichnete Kletterer und Springer. Bereits Öffnungen von etwa 3 cm reichen aus, um in Gebäude einzudringen. Er nutzt Regenrinnen, Bäume oder Fassaden als Aufstiegshilfe. Hat er sich einmal etabliert, zeigt er ein ausgeprägtes Revierverhalten und lässt sich nur schwer vertreiben.
 								
 					weiterlesen » Waschbär und Marder: Fallenkurs für den Einsatz von Lebendfallen]]></content>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alzenauer Wochenmarkt: Änderungen im November und Dezember (Alzenau Mitteilungen)]]></title>
-        <id>https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/Alzenauer-Wochenmarkt-%C3%84nderungen-im-November-und-Dezember.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7929.1&amp;NavID=2413.44&amp;startkat=1.218</id>
-        <link href="https://www.alzenau.de/B%C3%BCrger/Rathaus-Service/Ver%C3%B6ffentlichungen/Pressemeldungen-Aktuelles/Alzenauer-Wochenmarkt-%C3%84nderungen-im-November-und-Dezember.php?object=tx,2413.4.1&amp;ModID=7&amp;FID=2413.7929.1&amp;NavID=2413.44&amp;startkat=1.218"/>
-        <updated>2026-12-21T20:38:14.765Z</updated>
-        <content type="html"><![CDATA[ Aufgrund der Aufbauarbeiten für den Alzenauer Weihnachtsmarkt wird der Wochenmarkt am Donnerstag, 26. November 2026, in die Burgstraße verlegt. An diesem Tag ist der Markt bis 13 Uhr geöffnet.
-								
-					weiterlesen » Alzenauer Wochenmarkt: Änderungen im November und Dezember]]></content>
     </entry>
 </feed>
